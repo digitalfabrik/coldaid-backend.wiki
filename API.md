@@ -11,8 +11,8 @@ The reply will be a JSON list of all accommodations of the region with the follo
 * `description (HTML)`: The description of the accommodation as html markup since the description is a rich text field with formatting and styling.
 * `short_description (String)`: This field is the short description of the accommodation (String)
 * `opening_hours (Object)`:
-	* `from (String)`: Time string of the start of the opening time in format `hh:mm:ss`
-	* `to (String)` : Time string of the closing time of the accommodation in format `hh:mm:ss`
+	* `from (String)`: Time string of the start of the opening time in format `hh:mm:ss` (24 hour format)
+	* `to (String)` : Time string of the closing time of the accommodation in format `hh:mm:ss` (24 hour format)
 * `address (Object)`:  
 	* `street (String)` 
 	* `plz (String)`
