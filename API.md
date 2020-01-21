@@ -1,6 +1,6 @@
 # Accommodations
 The accommodations endpoint can be found at the following url:  
-`/api/<region_slug>/<language_code>/accommodations`
+`/api/<region_slug>/<language_code>/accommodations`  
 As an example for the cms running on localhost the url for the region Augsburg in English could look like this:  
 `GET localhost:8000/api/augsburg/en-us/accommodations`
 
