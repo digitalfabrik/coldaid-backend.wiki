@@ -7,7 +7,7 @@ As an example for the cms running on localhost the url for the region Augsburg i
 The reply will be a JSON list of all accommodations of the region with the following fields:
 
 * `name (String)` : The name of the accommodation 
-* `current_language (String)`: The currently displayed language of the current accommodation (as language code). If the accommodation doesn't have the language that was requested by request then it falls back to the default language of that accommodation. So it could happen that an accommodation will be displayed in German even though it was requested in English because of this.
+* `current_language (String)`: The currently displayed language of the current accommodation (as language code). If the accommodation doesn't have the language that was requested by request then it falls back to the default language of the region the accommodation belongs to. So it could happen that an accommodation will be displayed in German even though it was requested in English because of this.
 * `description (HTML)`: The description of the accommodation as html markup since the description is a rich text field with formatting and styling.
 * `short_description (String)`: This field is the short description of the accommodation
 * `opening_hours (Object)`:
