@@ -50,22 +50,19 @@ The regions  endpoint can be found at the following url:
 `/api/regions/`
 will return a list of regions in the systems with the following fields.
 * `id (integer)`: The id of the region
-* `name (string)`: The full name of the region 
+* `name (string)`: The name of the region 
 * `path (string)`: The slug of the region or identifiable name used in the url (used for inserting wherever `<region_slug>`) is asked in the api
-* `live (boolean)`: shows if the current region is active
-* `prefix (string)`: the prefix of the current region (for example City)
-* `name_without_prefix (string)`: the name without the prefix
-* `plz (string)`: the postal code
-* `extras (boolean)`: shows if extras are enabled
-* `events (boolean)`: shows if 
-* `longitude (float)`:
-* `langitude (float)`:
-* `aliases (list)`:
+* `administrative_division (string)`: the administrative division of the current region (for example City)
+* `postal_code (string)`: The postal code
+* `longitude (float)`: The longitude geo coordinate of the rough center of the region
+* `langitude (float)`: The langitude geo coordinate of the rough center of the region
+
 # Languages
 The languages endpoint can be found at the following url:  
 `/api/<region_slug>/languages`
 displays all languages of a region
-* `id (integer)`: 
-* `code(string)`:
-* `native_name(string)`:
-* `dir(string)`:
+* `id (integer)`: The id of the language
+* `code (string)`: The language code in the format language-country (e.g. "de-de" or "en-us")
+* `native_name (string)`: The language's native name
+* `english_name (string)`: The name of the language in english
+* `text_direction (string)`: The text direction, either "ltr" or "rtl"
