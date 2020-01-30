@@ -13,6 +13,9 @@ The reply will be a JSON list of all accommodations of the region with the follo
 * `opening_hours (Object)`:
 	* `from (String)`: Time string of the start of the opening time in format `hh:mm:ss` (24 hour format)
 	* `to (String)` : Time string of the closing time of the accommodation in format `hh:mm:ss` (24 hour format)
+* `intake_hours (Object)`:
+	* `from (String)`: Time string of the start of the intake timeframe in format `hh:mm:ss` (24 hour format)
+	* `to (String)` : Time string of the ending of the intake timeframe of the accommodation in format `hh:mm:ss` (24 hour format)
 * `address (Object)`:  
 	* `street (String)` 
 	* `plz (String)`
