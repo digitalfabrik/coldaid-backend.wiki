@@ -46,6 +46,9 @@ The reply will be a JSON list of all accommodations of the region with the follo
 	* `num_beds (integer)`:  the total amounts of beds available
 	* `num_free_beds (integer)`: the number of beds that are currently free
 # Regions
+The regions  endpoint can be found at the following url:  
+`/api/regions/`
+will return a list of regions in the systems with the following fields.
 * `id (integer)`: The id of the region
 * `name (string)`: The full name of the region 
 * `path (string)`: The slug of the region or identifiable name used in the url (used for inserting wherever `<region_slug>`) is asked in the api
@@ -58,4 +61,11 @@ The reply will be a JSON list of all accommodations of the region with the follo
 * `longitude (float)`:
 * `langitude (float)`:
 * `aliases (list)`:
-
+# Languages
+The languages endpoint can be found at the following url:  
+`/api/<region_slug>/languages`
+displays all languages of a region
+* id (integer)`: 
+*`code(string)`:
+*`native_name(string)`:
+*`dir(string1)`:
