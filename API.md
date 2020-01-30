@@ -45,4 +45,17 @@ The reply will be a JSON list of all accommodations of the region with the follo
 	* `target_group (String)`: the target group for this bed (i.e. female, male, with animals etc)
 	* `num_beds (integer)`:  the total amounts of beds available
 	* `num_free_beds (integer)`: the number of beds that are currently free
+# Regions
+* `id (integer)`: The id of the region
+* `name (string)`: The full name of the region 
+* `path (string)`: The slug of the region or identifiable name used in the url (used for inserting wherever `<region_slug>`) is asked in the api
+* `live (boolean)`: shows if the current region is active
+* `prefix (string)`: the prefix of the current region (for example City)
+* `name_without_prefix (string)`: the name without the prefix
+* `plz (string)`: the postal code
+* `extras (boolean)`: shows if extras are enabled
+* `events (boolean)`: shows if 
+* `longitude (float)`:
+* `langitude (float)`:
+* `aliases (list)`:
 
