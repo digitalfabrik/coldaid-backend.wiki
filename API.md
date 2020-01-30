@@ -65,7 +65,7 @@ will return a list of regions in the systems with the following fields.
 The languages endpoint can be found at the following url:  
 `/api/<region_slug>/languages`
 displays all languages of a region
-* id (integer)`: 
-*`code(string)`:
-*`native_name(string)`:
-*`dir(string1)`:
+* `id (integer)`: 
+* `code(string)`:
+* `native_name(string)`:
+* `dir(string)`:
